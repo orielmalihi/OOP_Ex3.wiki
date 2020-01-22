@@ -25,13 +25,21 @@ The user chooses a robot and a fruit target and than the robots goes to ear that
 
 In the Auto-Game the user can't control the robots, he can only see of well they are doing. when a robot does not have fruit to eat or it got to a fruit and ate it he will get a new mission to a new fruit.
 
+> **Search Alogorithm**
+
+Each robot get a "mission" to a fruit, and there can not be to robots going after the same fruit.
+The code calculates the value of a fruit this way:
+let R be a Robot, T be the time it takes the robot to get to the fruit, and V the actual value of the fruit, then the final value of a fruit for robot R will be V/T. For each robot the algorithm does this calculation for each fruit and than gives the robot its most valuble mission.
+
 ----------
 ## Graphics
 The GUI shows the user the map, the fruits and the robots in every moment of the game. In addition it shows the time untill the game is over in seconds, the current score and instructions for the user.
 
+----------
+## SQL And Statistics
 
-    
-
+There is an option to connect to an SQL data base and to save there the logs and kml files of this game.
+In addition with a click of a button the user can watc the statistics of the game, like: jow many games were played? what is the user best score for every level, current level, and more..
 
 ----------
 
@@ -44,6 +52,3 @@ For more info about kml click here : [KML information](https://developers.google
 
 
 ***For more info visit my wiki page!***
-
-
-
